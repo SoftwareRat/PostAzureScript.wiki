@@ -1,4 +1,4 @@
-## Server 2012 workarround
+## Server 2012 workaround
 Default Server 2012 R2 PowerShell version is 4.0, what is out-to-date, so we need to upgrade to 5.1
 
 1. Open elevated Windows PowerShell 
